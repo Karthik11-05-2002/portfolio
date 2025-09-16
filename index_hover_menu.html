@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nalla Karthik - ERP Consultant</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    /* Floating square menu */
+    .menu {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      width: 50px;
+      height: 50px;
+      background: #1e2a38;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 1000;
+      transition: width 0.3s ease, height 0.3s ease;
+      overflow: hidden;
+    }
+
+    .menu:hover {
+      width: 180px;
+      height: auto;
+      padding: 10px;
+    }
+
+    .menu h2 {
+      color: white;
+      font-size: 1em;
+      text-align: center;
+      margin: 0;
+    }
+
+    .menu-links {
+      display: none;
+      flex-direction: column;
+      margin-top: 10px;
+    }
+
+    .menu:hover .menu-links {
+      display: flex;
+    }
+
+    .menu-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 0;
+      transition: 0.3s;
+    }
+
+    .menu-links a:hover {
+      color: #4a90e2;
+    }
+
+    /* Main Content */
+    main {
+      max-width: 900px;
+      margin: 100px auto;
+      padding: 20px;
+    }
+
+    section {
+      background: white;
+      margin-bottom: 40px;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      margin-top: 0;
+      color: #0073e6;
+    }
+
+    h2 {
+      color: #0073e6;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 8px 0;
+      padding-left: 15px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: "✔";
+      color: #0073e6;
+      position: absolute;
+      left: 0;
+    }
+
+    a.link {
+      color: #0073e6;
+      text-decoration: none;
+    }
+
+    a.link:hover {
+      text-decoration: underline;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <!-- Square Menu -->
+  <div class="menu">
+    <h2>☰</h2>
+    <div class="menu-links">
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    <section>
+      <h1>Nalla Karthik</h1>
+      <p>ERP Consultant</p>
+      <p>
+        As an ERP Consultant, I specialize in implementing complete ERP systems for businesses. I provide a single, unified solution for every segment of a company, helping them streamline operations and prepare for new challenges.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Print Layouts</li>
+        <li>Workflows: O2C (Order-to-Cash) & P2P (Procure-to-Pay)</li>
+        <li>Account Masters Setup for Companies</li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul>
+        <li><b>Focus Softnet Pvt Ltd</b> – ERP Consultant (3 months – Present)</li>
+        <li><b>Kapil Technologies</b> – ERP Consultant (13 months)</li>
+        <li><b>Policybazaar</b> – Operations Executive (3 months)</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        🔗 <a class="link" href="https://www.linkedin.com/in/karthik-nalla-04709522a" target="_blank">LinkedIn Profile</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
